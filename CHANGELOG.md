@@ -2,6 +2,11 @@
 
 All notable changes to tracta. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.3.1] — 2026-11-29
+
+### Changed
+- macOS binaries are signed with a Developer ID and notarized by Apple. They are built and submitted on the maintainer's Mac by `scripts/release.sh`; no program behaviour changed.
+
 ## [0.3.0] — 2026-10-30
 
 ### Added
