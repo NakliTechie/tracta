@@ -2,6 +2,11 @@
 
 All notable changes to tracta. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.3.2] — 2026-11-29
+
+### Security
+- Built with Go 1.27.4, which fixes GO-2026-6859 (a net/http crash). `go.mod` now requires Go 1.27.4. No source change.
+
 ## [0.3.1] — 2026-11-29
 
 ### Changed
