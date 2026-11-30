@@ -2,6 +2,11 @@
 
 All notable changes to tracta. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.3.3] — 2026-11-30
+
+### Security
+- Dependencies upgraded to their latest versions. OpenTelemetry moves from 1.33.0 to 1.47.0, which fixes GO-2026-6975; tracta's code never called the affected function. `govulncheck` reports no vulnerabilities. No source change.
+
 ## [0.3.2] — 2026-11-29
 
 ### Security

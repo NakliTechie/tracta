@@ -18,7 +18,7 @@ import (
 	"github.com/NakliTechie/tracta/internal/provider"
 )
 
-var version = "0.3.2"
+var version = "0.3.3"
 
 func fail(format string, a ...any) {
 	fmt.Fprintf(os.Stderr, "tracta: "+format+"\n", a...)
